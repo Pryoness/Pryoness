@@ -1,35 +1,51 @@
-# A social profile in Rust
+# Projects
 
-I’m building a page where visitors can find a creator’s work in one place. The creator can rearrange the page privately, preview it on a phone and publish when it looks right.
+Each project has its own feature guide and release history.
 
-## What happens when a stream ends?
+## Anime Bot
 
-A featured card can disappear on its own. The regular cards stay in place, and visitors who open the page later see the current list even with browser scripts disabled.
+A game companion for organizing player profiles, reaction choices and puzzle practice.
 
-Rust decides which cards are visible before it sends the page. This small example uses minutes since the start of a sample day.
+## Discord Streamer
 
-```rust
-fn visible(hidden: bool, start: u32, end: u32, minute: u32) -> bool {
-    !hidden && (start..end).contains(&minute)
-}
+A shared player for music, videos and live television during group calls.
 
-fn main() {
-    assert!(!visible(false, 60, 90, 59));
-    assert!(visible(false, 60, 90, 60));
-    assert!(!visible(false, 60, 90, 90));
-    assert!(!visible(true, 60, 90, 75));
-}
-```
+## PokeBot
 
-## What else works
+A game dashboard for organizing time-limited encounters and tracking progress.
 
-| Feature | Why it matters |
-| --- | --- |
-| Private preview | Try a new layout before visitors see it. |
-| Revision checks | Two open drafts cannot silently overwrite one another. |
-| Restore | Bring back the previous profile after a mistake. |
-| Daily totals | Compare activity without creating a history for each visitor. |
+## Device Farm
 
-## How I checked the rewrite
+A flexible workspace for viewing several phone and tablet screens together.
 
-I compared the old and new pages with sample content, tried conflicting edits, and tested the exact minute a card changes visibility. I also rehearsed switching back to the previous version if a release check fails.
+## TapChoir
+
+An experimental toolkit for screen sharing and organizing groups of mobile devices.
+
+## Agent Office
+
+An animated workspace for following projects, discussing ideas and reviewing changes.
+
+## Media Presence
+
+A collection of viewing cards that pair movie and episode details with artwork.
+
+## Media Center
+
+A guide to television schedules and requests for movies and shows.
+
+## Main Site
+
+A central place to find applications and keep track of routine maintenance.
+
+## Shared Tools
+
+A collection of reusable components for building and checking related projects.
+
+## Project History
+
+A record of how projects develop from proposed changes into published releases.
+
+## Social Profile
+
+A customizable profile page for presenting a collection of social channels.
