@@ -46,6 +46,10 @@ A collection of reusable components for building and checking related projects.
 
 A record of how projects develop from proposed changes into published releases.
 
+## Downloads
+
+A dashboard for managing downloads and checking their progress.
+
 ## Social Profile
 
 A customizable profile page for presenting a collection of social channels.
